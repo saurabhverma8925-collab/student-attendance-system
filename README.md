@@ -98,5 +98,26 @@ mvn test
 # ConcurrencyTest proves LoginAttemptTracker thread safety (50 threads)
 ```
 
+### Simultaneous attendance submissions (integration test)
+
+`AttendanceConcurrencyTest` races 24 threads against the same
+(student, subject, date) and asserts that exactly one row is stored, the other 23
+inserts are rejected by `uq_attendance`, and one row is left in the table. It needs a
+live MySQL instance, so it is opt-in:
+
+```bash
+cd java
+mvn test -Dsas.it=true
+# with explicit credentials:
+mvn test -Dsas.it=true -DDB_URL="jdbc:mysql://localhost:3306/sas" -DDB_USER=root -DDB_PASSWORD=secret
+```
+
+## Review 2 evidence
+
+[`REVIEW2.md`](REVIEW2.md) documents the Review 2 material: the layered package
+structure, the 10-table schema with its constraints and indexes, the JDBC
+connectivity path with a save-then-reload proof, screen captures at 1440 / 768 /
+390 px, and the status of each Review 1 feedback item.
+
 ## License
 Educational project for Java Programming course.
