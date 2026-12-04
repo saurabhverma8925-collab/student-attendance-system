@@ -1,2 +1,13 @@
-skills/
 node_modules/
+.next/
+.env
+*.log
+db/
+download/
+upload/
+skills/
+.vercel/
+.netlify/
+tool-results/
+tests/
+examples/

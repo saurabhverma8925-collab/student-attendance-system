@@ -1,5 +1,0 @@
-# Supabase PostgreSQL connection
-# Replace with your Supabase project URL and credentials
-DB_URL=jdbc:postgresql://db.dafvnspqfeoaudbyzuju.supabase.co:5432/postgres
-DB_USER=postgres
-DB_PASSWORD=your-supabase-database-password
