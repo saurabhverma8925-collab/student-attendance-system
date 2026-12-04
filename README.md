@@ -118,7 +118,7 @@ This project uses Supabase as the database backend (PostgreSQL 15).
 
 ### Supabase Project Reference
 
-Project ref: `dafvnspqfeoaudbyzuju`
+Project ref: `srwlihhvipuorndnjbgk`
 
 
 ## Review 2 Changes
@@ -159,7 +159,7 @@ All 4 items from the Review 1 feedback (score 32/33) have been addressed:
 - `DBConnection.java`: loads `org.postgresql.Driver`, defaults to `jdbc:postgresql://`
 - `schema.sql`: `AUTO_INCREMENT` → `BIGSERIAL`, `DATETIME` → `TIMESTAMP`, added `CHECK` constraints
 - `seed.sql`: `TRUNCATE ... RESTART IDENTITY CASCADE` (PostgreSQL syntax), `$2a$` BCrypt hashes
-- `db.properties.example`: Supabase connection template (`db.dafvnspqfeoaudbyzuju.supabase.co`)
+- `db.properties.example`: Supabase connection template (`db.srwlihhvipuorndnjbgk.supabase.co`)
 
 ### Test Suite (12 tests total)
 
