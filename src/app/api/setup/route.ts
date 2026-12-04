@@ -79,7 +79,7 @@ export async function GET() {
     return NextResponse.json({
       error: 'Setup failed',
       message: e.message,
-      hint: 'Make sure DATABASE_URL is set in Vercel Environment Variables to your Supabase PostgreSQL connection string. Format: postgresql://postgres:YOUR_PASSWORD@db.dafvnspqfeoaudbyzuju.supabase.co:5432/postgres',
+      hint: 'Make sure DATABASE_URL is set in Vercel Environment Variables to your Supabase PostgreSQL connection string. Format: postgresql://postgres:YOUR_PASSWORD@db.srwlihhvipuorndnjbgk.supabase.co:5432/postgres',
     }, { status: 500 })
   }
 }
